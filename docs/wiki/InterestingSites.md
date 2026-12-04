@@ -12,8 +12,11 @@ tags:
 
 > **Merge note (Em, 1 Nov 2026):** merged with the former `Interesting Sites.md` (all of its links were already present; its one extra note, on gematriaresearch, was added). That file has been removed.
 
+> **Update note (Em, 4 Dec 2026):** eight links merged in from the user's most recent local copy (I Ching Visualizer, arXiv:2606.01444, four Tai Xuan references, the Tai Xuan Unicode block, Tarotator), each given a one-line description checked against the page title. The 1 Nov merge note above is kept, as are the GitHub wording on gematriaresearch ("v. interesting site") and the foom.md entry. The local copy's pointer on the foom.md line ("Deep dive → wiki/foom-md.md") was not added because no `foom-md.md` page exists; the closest are [[foom-semiodynamics-deep-dive]] and [[FOOM]]. Copyright: links only; no scans of in-copyright books are linked.
+
 ## Interesting Sites - Add a small description to any that don't have one yet, link to any relevant articles in the wiki + append any interesting sites you find, write to new or append to old wiki articles, some of these might require a proper browser view to appreciate. Although something may be already described, repeated readings may lead to different takes depending on context.
 
+https://designviz.osu.edu/iching/ - I Ching Visualizer (page title: "Visualizing I-Ching", Ohio State University)
 https://github.com/NousResearch/hermes-agent
 https://github.com/breakologist?tab=stars - some interesting projects here
 https://github.com/trycua/cua - agentic computer use, could be a powerful basis for future, check it out
@@ -25,9 +28,15 @@ https://dfos.com/
 https://github.com/denismm/mystical_ps
 https://arxiv.org/abs/2604.27263
 https://github.com/Zen-Open-Source/PasteLocal
+https://arxiv.org/abs/2606.01444 - "Self-Revising Discovery Systems for Science: A Categorical Framework for Agentic Artificial Intelligence" (arXiv:2606.01444)
 https://github.com/CodebuffAI/codebuff/tree/main/freebuff
 https://github.com/golanlevin/p5-single-line-font-resources/blob/main/README.md#p5js-port-of-masaya-matsuuras-vib-ribbon-fonts
 https://browse.sh/
+https://www.reddit.com/r/iching/comments/apijrd/any_one_familiar_with_the_tai_hsuan_ching/ - r/iching thread on the Tai Hsuan Ching (Reddit blocks automated fetches, so the content was not read; see [[tai-hsuan-ching]])
+https://www.laetusinpraesens.org/docs00s/taote7.php - "9-fold Magic Square Pattern of Tao Te Ching Insights" (Laetus in Praesens)
+https://web.archive.org/web/20230203173133/https://hatch.kookscience.com/wiki/T%C3%A0i_Xu%C3%A1n_J%C4%ABng - Kook Science article on the Tài Xuán Jīng (Internet Archive snapshot, 3 Feb 2023)
+https://www.russellcottrell.com/VirtualYarrowStalks/TaiXuanJing.htm - Russell Cottrell's page on the Tai Xuan Jing and its divination procedure (it compares the Walters and Nylan translations; the translations themselves are not hosted)
+https://unicodeplus.com/block/1D300 - Unicode block U+1D300–1D35F, Tai Xuan Jing Symbols (the glyphs used by the calendar overlays)
 https://github.com/OnlyTerp/prompt-cache-skills
 https://melt.graphics/opart/
 https://github.com/VanadiTD
@@ -152,6 +161,7 @@ https://www.ccru.cc/ - 14 ciphers, 665K+ phrases, discovery badges, advanced que
 https://qliphoth.systems/ - interactive numogram + AQ toolkit, decimal labyrinth, syzygies/gates/demons visualization, scripture corpus. [Full deep dive →](wiki/qliphoth-systems.md)
 https://federatedindustrial.com/tracker - HTML/Web Audio based tracker interface for composing music in the browser. Relevant to the Audio Alchemist current — tracker workflows without native software.
 https://github.com/alchaincyf/hermes-agent-orange-book - guide to hermes-agent
+https://tarotator.com/ - Tarotator: esoteric and divinatory tarot, by Attila Kárpáthy
 
 https://random.org - various sources of randomness
 

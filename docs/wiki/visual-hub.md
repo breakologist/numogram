@@ -242,6 +242,17 @@ Closed-loop VAE hallucination with classifier-aligned iteration for generating z
 MOD tracker with numogram-native extensions for zone-constrained composition.
 ![[mod-writer-pipeline-debug.md]]
 
+### Hermes Agent — Art & Visualization Skills
+Interactive p5.js gallery of the project's creative/visual skills, mapped to numogram zones and categories.
+Drag to pan, scroll to zoom, hover to read, click to focus, filter by category.
+~50 entries: geometry engines, interactive sketches, card generators, pipelines, tools.
+
+**File:** `assets/hermes-art-skills-gallery.html`
+**Categories:** Geometry / Sketch / Cards / Generate / Pipeline / Tools
+**Note on Steam Deck / small screens:** the canvas is full-viewport; on narrow resolutions the filter buttons may crowd. A future patch should add a collapsible filter bar and responsive card sizing.
+
+> **Verification note (Em, 4 Dec 2026):** the gallery file `assets/hermes-art-skills-gallery.html` named above is **not in the repository** (`docs/wiki/assets/` has no such file), so the gallery cannot be opened from here and the "~50 entries" count is unchecked [repo listing, 4 Dec 2026]. This section was merged from the user's most recent local copy of this page; the GitHub version's Off-by-One Wing bullet and its syzygy notation (`0::9` through `4::5` in the Syzygy Pair Gallery description) were kept, where the local copy had dropped the bullet and written `9::0` through `5::4`. See [[hermes-atlas]] and [[visual-lineage]].
+
 ---
 
 ## Mathematical Deep Dives
